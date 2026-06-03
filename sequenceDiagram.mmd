@@ -1,0 +1,76 @@
+sequenceDiagram
+    title Admin Warehouse — CRUD Flow
+
+    actor AW as Admin Warehouse
+    participant LP as Login Page
+    participant CV as Convex DB
+    participant UI as Admin Dashboard
+
+    AW->>LP: Input username + password (role: admin)
+    LP->>CV: mutation(api.users.login, {username, password})
+    CV-->>LP: {id, name, role: "admin"}
+    LP->>LP: storeUser() → localStorage
+    LP-->>AW: Redirect → /admin
+
+    rect rgb(20, 40, 20)
+        Note over AW,CV: CRUD Stok Bahan Makanan
+        AW->>UI: Buka /admin/ingredients
+        UI->>CV: useQuery(api.ingredients.list)
+        CV-->>UI: Daftar bahan makanan
+
+        AW->>UI: Tambah bahan (klik "+ Tambah Bahan")
+        UI->>CV: mutation(api.ingredients.create, {name, unit, currentStock, ...})
+        CV-->>UI: ID bahan baru + list diperbarui real-time
+
+        AW->>UI: Edit bahan (klik ikon pensil)
+        UI->>CV: mutation(api.ingredients.update, {id, ...updates})
+        CV-->>UI: Data diperbarui
+
+        AW->>UI: Hapus bahan (klik ikon hapus)
+        UI->>CV: mutation(api.ingredients.remove, {id})
+        CV->>CV: Hapus resep terkait
+        CV-->>UI: Bahan & resep dihapus
+    end
+
+    rect rgb(20, 20, 40)
+        Note over AW,CV: CRUD Menu
+        AW->>UI: Buka /admin/menu
+        AW->>UI: Tambah/Edit/Hapus menu
+        UI->>CV: mutation(api.menu.create | update | remove, {...})
+        CV-->>UI: Menu diperbarui
+
+        AW->>UI: Toggle status aktif/nonaktif
+        UI->>CV: mutation(api.menu.update, {id, isActive: !current})
+        CV-->>UI: Status berubah
+    end
+
+    rect rgb(40, 20, 20)
+        Note over AW,CV: Set Resep / BOM (Bill of Materials)
+        AW->>UI: Buka /admin/recipes
+        UI->>CV: useQuery(api.recipes.listAll)
+        CV-->>UI: Semua resep + info menu & bahan
+
+        AW->>UI: Expand menu → Tambah Bahan ke Resep
+        UI->>CV: mutation(api.recipes.upsert, {menuId, ingredientId, quantity, unit})
+        CV-->>UI: Resep disimpan
+
+        AW->>UI: Hapus bahan dari resep
+        UI->>CV: mutation(api.recipes.removeItem, {id})
+        CV-->>UI: Entri resep dihapus
+    end
+
+    rect rgb(40, 30, 10)
+        Note over AW,CV: Stock In & Penyesuaian
+        AW->>UI: Buka /admin/stock-in
+        AW->>UI: Klik "Stock In" pada bahan
+        UI->>CV: mutation(api.ingredients.stockIn, {id, quantity, reason})
+        CV->>CV: currentStock += quantity
+        CV->>CV: Insert stockTransaction {type: "in"}
+        CV-->>UI: Stok diperbarui + transaksi tercatat
+
+        AW->>UI: Klik "Adjust" (stock opname)
+        UI->>CV: mutation(api.ingredients.stockAdjustment, {id, newStock, reason})
+        CV->>CV: currentStock = newStock
+        CV->>CV: Insert stockTransaction {type: "adjustment"}
+        CV-->>UI: Stok disesuaikan
+    end

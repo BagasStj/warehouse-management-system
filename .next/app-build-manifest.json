@@ -1,0 +1,116 @@
+{
+  "pages": {
+    "/_not-found/page": [
+      "static/chunks/webpack-3a9f412c57dce094.js",
+      "static/chunks/4bd1b696-c5df501e14121bc7.js",
+      "static/chunks/517-b95010b5df28103b.js",
+      "static/chunks/main-app-bb2f58743cee66a8.js",
+      "static/chunks/app/_not-found/page-c7b23d8656b707ad.js"
+    ],
+    "/layout": [
+      "static/chunks/webpack-3a9f412c57dce094.js",
+      "static/chunks/4bd1b696-c5df501e14121bc7.js",
+      "static/chunks/517-b95010b5df28103b.js",
+      "static/chunks/main-app-bb2f58743cee66a8.js",
+      "static/css/7399ef6ea2caa3c7.css",
+      "static/chunks/540-c51d135f7cd0343d.js",
+      "static/chunks/app/layout-8b68a790f460b5d6.js"
+    ],
+    "/page": [
+      "static/chunks/webpack-3a9f412c57dce094.js",
+      "static/chunks/4bd1b696-c5df501e14121bc7.js",
+      "static/chunks/517-b95010b5df28103b.js",
+      "static/chunks/main-app-bb2f58743cee66a8.js",
+      "static/chunks/540-c51d135f7cd0343d.js",
+      "static/chunks/971-5f360e049962ac66.js",
+      "static/chunks/app/page-bc785d228142abd9.js"
+    ],
+    "/admin/layout": [
+      "static/chunks/webpack-3a9f412c57dce094.js",
+      "static/chunks/4bd1b696-c5df501e14121bc7.js",
+      "static/chunks/517-b95010b5df28103b.js",
+      "static/chunks/main-app-bb2f58743cee66a8.js",
+      "static/chunks/803-03e0307a598524a3.js",
+      "static/chunks/app/admin/layout-471523d7bc9503df.js"
+    ],
+    "/admin/menu/page": [
+      "static/chunks/webpack-3a9f412c57dce094.js",
+      "static/chunks/4bd1b696-c5df501e14121bc7.js",
+      "static/chunks/517-b95010b5df28103b.js",
+      "static/chunks/main-app-bb2f58743cee66a8.js",
+      "static/chunks/540-c51d135f7cd0343d.js",
+      "static/chunks/971-5f360e049962ac66.js",
+      "static/chunks/app/admin/menu/page-eb2403aa19739c91.js"
+    ],
+    "/admin/page": [
+      "static/chunks/webpack-3a9f412c57dce094.js",
+      "static/chunks/4bd1b696-c5df501e14121bc7.js",
+      "static/chunks/517-b95010b5df28103b.js",
+      "static/chunks/main-app-bb2f58743cee66a8.js",
+      "static/chunks/540-c51d135f7cd0343d.js",
+      "static/chunks/971-5f360e049962ac66.js",
+      "static/chunks/803-03e0307a598524a3.js",
+      "static/chunks/app/admin/page-740c6a3ccbec1fa5.js"
+    ],
+    "/management/layout": [
+      "static/chunks/webpack-3a9f412c57dce094.js",
+      "static/chunks/4bd1b696-c5df501e14121bc7.js",
+      "static/chunks/517-b95010b5df28103b.js",
+      "static/chunks/main-app-bb2f58743cee66a8.js",
+      "static/chunks/803-03e0307a598524a3.js",
+      "static/chunks/app/management/layout-fd446654e09df738.js"
+    ],
+    "/management/food-stock/page": [
+      "static/chunks/webpack-3a9f412c57dce094.js",
+      "static/chunks/4bd1b696-c5df501e14121bc7.js",
+      "static/chunks/517-b95010b5df28103b.js",
+      "static/chunks/main-app-bb2f58743cee66a8.js",
+      "static/chunks/540-c51d135f7cd0343d.js",
+      "static/chunks/971-5f360e049962ac66.js",
+      "static/chunks/app/management/food-stock/page-ba16c78593630701.js"
+    ],
+    "/admin/stock-in/page": [
+      "static/chunks/webpack-3a9f412c57dce094.js",
+      "static/chunks/4bd1b696-c5df501e14121bc7.js",
+      "static/chunks/517-b95010b5df28103b.js",
+      "static/chunks/main-app-bb2f58743cee66a8.js",
+      "static/chunks/540-c51d135f7cd0343d.js",
+      "static/chunks/971-5f360e049962ac66.js",
+      "static/chunks/app/admin/stock-in/page-0166ff25052f1511.js"
+    ],
+    "/admin/ingredients/page": [
+      "static/chunks/webpack-3a9f412c57dce094.js",
+      "static/chunks/4bd1b696-c5df501e14121bc7.js",
+      "static/chunks/517-b95010b5df28103b.js",
+      "static/chunks/main-app-bb2f58743cee66a8.js",
+      "static/chunks/540-c51d135f7cd0343d.js",
+      "static/chunks/971-5f360e049962ac66.js",
+      "static/chunks/app/admin/ingredients/page-4b58072df84e1b19.js"
+    ],
+    "/management/ingredient-stock/page": [
+      "static/chunks/webpack-3a9f412c57dce094.js",
+      "static/chunks/4bd1b696-c5df501e14121bc7.js",
+      "static/chunks/517-b95010b5df28103b.js",
+      "static/chunks/main-app-bb2f58743cee66a8.js",
+      "static/chunks/540-c51d135f7cd0343d.js",
+      "static/chunks/971-5f360e049962ac66.js",
+      "static/chunks/app/management/ingredient-stock/page-3f4e95a99cdf2c14.js"
+    ],
+    "/admin/recipes/page": [
+      "static/chunks/webpack-3a9f412c57dce094.js",
+      "static/chunks/4bd1b696-c5df501e14121bc7.js",
+      "static/chunks/517-b95010b5df28103b.js",
+      "static/chunks/main-app-bb2f58743cee66a8.js",
+      "static/chunks/540-c51d135f7cd0343d.js",
+      "static/chunks/971-5f360e049962ac66.js",
+      "static/chunks/app/admin/recipes/page-587eebee7eeecc04.js"
+    ],
+    "/management/page": [
+      "static/chunks/webpack-3a9f412c57dce094.js",
+      "static/chunks/4bd1b696-c5df501e14121bc7.js",
+      "static/chunks/517-b95010b5df28103b.js",
+      "static/chunks/main-app-bb2f58743cee66a8.js",
+      "static/chunks/app/management/page-4d7a96a42e8a9c56.js"
+    ]
+  }
+}
